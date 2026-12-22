@@ -25,7 +25,7 @@ In 2020 all of us were talking about one thing. Covid. Right in the middle of it
 
 It wasn't hidden. We were just looking somewhere else.
 
-I've noticed that when something becomes the talk of the town, something else is usually cooking. Today the talk of the town is AI. Warren Buffett had [a rather good rule](https://www.berkshirehathaway.com/letters/1986.html) about being careful when everyone else is getting greedy.
+I've noticed that when something becomes the talk of the town, something else is usually cooking. Today the talk of the town is AI, layoffs, ai-bubble, machines taking over, etc. Warren Buffett had [a rather good rule](https://www.berkshirehathaway.com/letters/1986.html) about being careful when everyone else is getting greedy.
 
 I work with AI and I find it useful. I have no doubt it will change many things. But will every company that's building it make money? Will all these promises come true? And what happens to the rest of us in the process? These are the questions that bother me.
 
