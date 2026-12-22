@@ -12,7 +12,6 @@ og_description: "Everyone is talking about AI. I looked at what is holding up th
 og_image: "/assets/flow.png"
 twitter_card: "summary_large_image"
 published: true
-ai_note: "This one used AI far more than my usual loop. The opinions and the worry are mine, argued out over a long back and forth with Claude, which also drafted most of the text, including the opening, and checked claims against their sources. ChatGPT critiqued the drafts."
 faqs:
   - question: "Can a government afford Universal Basic Income?"
     answer: "Take India as an example. Paying 1,000 rupees a month to about 145 crore people would cost about 17.4 lakh crore rupees a year, roughly a third of the 2026-27 Union Budget. Supporters can argue for new taxes or fewer subsidies, but I would not plan my household finances around that cheque."
